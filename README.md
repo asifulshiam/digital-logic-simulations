@@ -88,6 +88,12 @@ The display sequence was modeled as a state machine and implemented with three f
 | `T FF_Group 4.circ` | Same state machine using T flip-flops |
 | `D FF_Group 4.circ` | Same state machine using D flip-flops |
 
+See [`project/docs/project-math.md`](project/docs/project-math.md) for the truth table, Boolean minimization, and sequential logic derivations.
+
+
+
+
+
 ## 🖼️ Screenshots
 
 ![Final Project Hardware](project/final.jpg)
