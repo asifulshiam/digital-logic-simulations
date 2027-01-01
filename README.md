@@ -13,7 +13,7 @@ The project brings it all together — a 7-Segment Display driver designed from 
 ```
 digital-logic-simulations/
 ├── simulations/    # Individual lab circuits (LS1–LS8)
-└── project/        # 7-Segment Display driver — all implementations + hardware photo
+└── project/        # 7-Segment Display driver — all implementations + final circuit diagram
 ```
 
 ## 🔬 Lab Simulations
@@ -65,18 +65,18 @@ The same display function was implemented using every major design method so gat
 
 | File | Method | Notes |
 |------|--------|-------|
-| `1st Canonical Form(SOP)_Group 4.circ` | Sum of Minterms | Correct but unminimized — most gates |
-| `2nd Canonical_Group 4.circ` | Product of Maxterms | Dual canonical form |
+| `1st Canonical Form(SOP).circ` | Sum of Minterms | Correct but unminimized — most gates |
+| `2nd Canonical.circ` | Product of Maxterms | Dual canonical form |
 | `2nd Canonical corrected.circ` | Corrected POS | Fixed version after verification |
-| `K-map_Group 4.circ` | K-map minimized | Fewest gates among gate-level implementations |
-| `Nand_Group 4.circ` | All-NAND | K-map result converted to universal NAND |
+| `K-map.circ` | K-map minimized | Fewest gates among gate-level implementations |
+| `Nand.circ` | All-NAND | K-map result converted to universal NAND |
 | `new NAND.circ` | Revised NAND | Corrected NAND implementation |
-| `Universal NOR_Group 4.circ` | All-NOR | NOR-only equivalent |
-| `4_1 MUX_Group 4.circ` | 4:1 Multiplexer | Input variable drives data lines |
-| `8_1 MUX_Group 4.circ` | 8:1 Multiplexer | One variable per select line |
-| `2_1 MUX_Group 4.circ` | 2:1 Multiplexer | Cascaded 2:1 MUX tree |
-| `3 to 8 Active High Decoder_Group 4.circ` | Decoder + OR gates | Each minterm is a decoder output |
-| `Final_Group 4.circ` | Optimized final circuit | Chosen implementation with lowest cost |
+| `Universal NOR.circ` | All-NOR | NOR-only equivalent |
+| `4_1 MUX.circ` | 4:1 Multiplexer | Input variable drives data lines |
+| `8_1 MUX.circ` | 8:1 Multiplexer | One variable per select line |
+| `2_1 MUX.circ` | 2:1 Multiplexer | Cascaded 2:1 MUX tree |
+| `3 to 8 Active High Decoder.circ` | Decoder + OR gates | Each minterm is a decoder output |
+| `Final.circ` | Optimized final circuit | Chosen implementation with lowest cost |
 
 ### Phase 2 — Sequential Implementations
 
@@ -84,9 +84,9 @@ The display sequence was modeled as a state machine and implemented with three f
 
 | File | Method |
 |------|--------|
-| `JK FF_Group 4.circ` | State machine using JK flip-flops |
-| `T FF_Group 4.circ` | Same state machine using T flip-flops |
-| `D FF_Group 4.circ` | Same state machine using D flip-flops |
+| `JK FF.circ` | State machine using JK flip-flops |
+| `T FF.circ` | Same state machine using T flip-flops |
+| `D FF.circ` | Same state machine using D flip-flops |
 
 See [`project/docs/project-math.md`](project/docs/project-math.md) for the truth table, Boolean minimization, and sequential logic derivations.
 
@@ -96,7 +96,7 @@ See [`project/docs/project-math.md`](project/docs/project-math.md) for the truth
 
 ## 🖼️ Screenshots
 
-![Final Project Hardware](project/final.jpg)
+![Final circuit diagram](project/final.jpg)
 
 ## 🛠️ Tools Used
 
