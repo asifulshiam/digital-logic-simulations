@@ -4,7 +4,7 @@
 
 ## 📖 Overview
 
-This repo contains Logisim Evolution `.circ` files built across 8 labs and a final group project. The work follows the natural progression of digital logic: starting from individual gates and Boolean algebra, building up through minimization techniques and arithmetic circuits, then crossing into sequential logic with flip-flops and clocked state machines.
+This repo contains Logisim `.circ` files built across 8 labs and a final group project. The work follows the natural progression of digital logic: starting from individual gates and Boolean algebra, building up through minimization techniques and arithmetic circuits, then crossing into sequential logic with flip-flops and clocked state machines.
 
 The project brings it all together — a 7-Segment Display driver designed from scratch using every major method covered (canonical forms, K-maps, universal gates, multiplexers, decoders, and three types of flip-flops) so the tradeoffs between approaches can be directly compared.
 
@@ -100,7 +100,7 @@ See [`project/docs/project-math.md`](project/docs/project-math.md) for the truth
 
 ## 🛠️ Tools Used
 
-- **Logisim Evolution 3.x** — open-source digital logic simulator
+- **Logisim 2.7.1** — open-source digital logic simulator
 - **7400-series TTL ICs** — 7400, 7402, 7404, 7408, 7432, 7486, 7483, 74107, 74138, 74151, 7474
 
 ## 🚀 How to Open
@@ -109,7 +109,7 @@ See [`project/docs/project-math.md`](project/docs/project-math.md) for the truth
 2. **File → Open** any `.circ` file.
 3. **Simulate → Go** to run the circuit, then click inputs to toggle values.
 
-> Files were built with Logisim Evolution 3.x. The older original Logisim may show layout warnings on open.
+> Files were saved with the original Logisim 2.7.1. Logisim Evolution opens them too, in compatibility mode, after an "old file format" warning.
 
 ## 📄 License
 
